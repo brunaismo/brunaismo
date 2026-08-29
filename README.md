@@ -12,6 +12,7 @@
   🇧🇷 <a>Português</a>
   &nbsp;•&nbsp;
   🇺🇸 <a>English</a>
+  &nbsp;•&nbsp;
   🇫🇷 <a>French</a>
 </p>
 
