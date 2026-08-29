@@ -9,24 +9,11 @@
 </p>
 
 <p align="center">
-  🇧🇷 <a href="#-sobre-mim">Português</a>
+  🇧🇷 <a>Português</a>
   &nbsp;•&nbsp;
-  🇺🇸 <a href="#-about-me">English</a>
+  🇺🇸 <a>English</a>
+  🇫🇷 <a>French</a>
 </p>
-
----
-
-<!-- ======================= ABOUT ME ======================= -->
-
-## 🇺🇸 About Me
-
-I'm a **Computer Engineering** student at **State University of Maranhão**, interested in software development and technology.
-
----
-
-## 🇧🇷 Sobre Mim
-
-Sou estudante de **Engenharia da Computação** na **Universidade Estadual do Maranhão**, interessada em desenvolvimento de software e tecnologia.
 
 ---
 
