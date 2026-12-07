@@ -105,7 +105,7 @@
 
 ---
 
-### `04 // ESTABLISH CONNECTION`
+### `04 // GET IN TOUCH`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brunaffmoreira/">
