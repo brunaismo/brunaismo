@@ -33,12 +33,14 @@
         <img src="https://img.shields.io/badge/HTML5-080B16?style=flat&logo=html5&logoColor=FF7043" />
         <img src="https://img.shields.io/badge/CSS3-080B16?style=flat&logo=css3&logoColor=00D9FF" />
         <img src="https://img.shields.io/badge/FastAPI-080B16?style=flat&logo=fastapi&logoColor=00E5A8" />
+        <img src="https://img.shields.io/badge/Bash-080B16?style=flat&logo=gnubash&logoColor=00D9FF" />
       </td>
     </tr>
     <tr>
       <td align="center"><b>Database & Systems</b></td>
       <td align="center">
         <img src="https://img.shields.io/badge/MySQL-080B16?style=flat&logo=mysql&logoColor=00D9FF" />
+        <img src="https://img.shields.io/badge/Power_BI-080B16?style=flat&logo=powerbi&logoColor=F2C811" />
         <img src="https://img.shields.io/badge/Linux-080B16?style=flat&logo=linux&logoColor=FCC624" />
       </td>
     </tr>
@@ -80,7 +82,7 @@
     </tr>
     <tr>
       <td align="center"><code>0x03</code></td>
-      <td align="center"><code>└─ INDUSTRIAL IOT</code></td>
+      <td align="center"><code>└─ INDUSTRIAL AUTOMATION</code></td>
       <td align="center">
         <a href="https://github.com/brunaismo/SmartLab-Industrial-Traceability-System"><b>SmartLab</b></a>
       </td>
