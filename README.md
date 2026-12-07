@@ -2,8 +2,6 @@
 
 <!-- ================= PROFILE ================= -->
 
-# [ BRUNA_ ] 👾
-
 <p align="center">
   <code>COMPUTER ENGINEERING</code> &nbsp; :: &nbsp;
   <code>SOFTWARE DEVELOPMENT</code> &nbsp; :: &nbsp;
@@ -15,10 +13,6 @@
 </p>
 
 ---
-
-### `00 // ABOUT ME`
-
-Computer Engineering student exploring software development, cybersecurity, and computer networks, with practical experience building applications and integrating APIs.
 
 ### `01 // TECH`
 
@@ -61,7 +55,40 @@ Computer Engineering student exploring software development, cybersecurity, and 
   </tbody>
 </table>
 
-### `02 // CERTIFICATIONS`
+<h3><code>02 // PROJECT ARCHIVE</code></h3>
+
+<div align="center">
+<table width="95%">
+  <tbody>
+    <tr>
+      <td align="center" width="12%"><code>0x01</code></td>
+      <td align="center" width="28%"><code>┌─ SECURITY</code></td>
+      <td align="center" width="42%">
+        <a href="https://github.com/brunaismo/GuardSys"><b>GuardSys</b></a>
+      </td>
+      <td align="center" width="18%"><sub>SECURITY PROJECT</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><code>0x02</code></td>
+      <td align="center"><code>├─ GEOSPATIAL</code></td>
+      <td align="center">
+        <a href="https://github.com/brunaismo/Flood-Risk-Mapping-Application"><b>Flood Risk Mapping Application</b></a>
+      </td>
+      <td align="center"><sub>GEOSPATIAL APPLICATION</sub></td>
+    </tr>
+    <tr>
+      <td align="center"><code>0x03</code></td>
+      <td align="center"><code>└─ INDUSTRIAL IOT</code></td>
+      <td align="center">
+        <a href="https://github.com/brunaismo/SmartLab-Industrial-Traceability-System"><b>SmartLab</b></a>
+      </td>
+      <td align="center"><sub>TRACEABILITY SYSTEM</sub></td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+### `03 // CERTIFICATIONS`
 
 ```text
 [PROGRAMMING]       C Essentials 1 · C Essentials 2
@@ -72,7 +99,7 @@ Computer Engineering student exploring software development, cybersecurity, and 
 
 ---
 
-### `03 // ESTABLISH CONNECTION`
+### `04 // ESTABLISH CONNECTION`
 
 <p align="center">
   <a href="https://www.linkedin.com/in/brunaffmoreira/">
