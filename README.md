@@ -55,6 +55,8 @@
   </tbody>
 </table>
 
+---
+
 <h3><code>02 // PROJECT ARCHIVE</code></h3>
 
 <div align="center">
@@ -87,6 +89,8 @@
   </tbody>
 </table>
 </div>
+
+---
 
 ### `03 // CERTIFICATIONS`
 
