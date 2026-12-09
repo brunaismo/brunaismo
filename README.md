@@ -1,12 +1,12 @@
-
-
 <!-- ================= PROFILE ================= -->
 
 <p align="center">
   <code>COMPUTER ENGINEERING</code> &nbsp; :: &nbsp;
   <code>SOFTWARE DEVELOPMENT</code> &nbsp; :: &nbsp;
-  <code>CYBERSECURITY</code>
+  <code>CYBERSECURITY</code> &nbsp; :: &nbsp;
+  <code>AUTOMATION</code>
 </p>
+
 
 <p align="center">
   🇧🇷 Portuguese &nbsp; :: &nbsp; 🇺🇸 English &nbsp; :: &nbsp; 🇫🇷 French
